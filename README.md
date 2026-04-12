@@ -1,10 +1,10 @@
-# 🌐 Neural Machine Translation: English → Hindi using MarianMT
+# Neural Machine Translation: English → Hindi using MarianMT
 
 A lightweight yet powerful **English-to-Hindi Neural Machine Translation (NMT)** system built with the pre-trained [`Helsinki-NLP/opus-mt-en-hi`](https://huggingface.co/Helsinki-NLP/opus-mt-en-hi) MarianMT model from Hugging Face. The system accepts typed input interactively and returns the Hindi translation in real time — runnable in Google Colab with GPU acceleration in under a minute.
 
 ---
 
-## 🧪 Example
+## Example
 
 ```
 Do you want to type? (y/n) y
@@ -20,7 +20,7 @@ Translated Text: तुम्हारा दिन अच्छा हो!
 
 ---
 
-## 🧠 Model: Helsinki-NLP/opus-mt-en-hi
+## Model: Helsinki-NLP/opus-mt-en-hi
 
 **MarianMT** is a family of encoder-decoder Transformer models trained on the [OPUS](https://opus.nlpl.eu/) corpus, optimized for sequence-to-sequence machine translation tasks.
 
@@ -38,7 +38,7 @@ Translated Text: तुम्हारा दिन अच्छा हो!
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 ```
  ┌──────────────────┐
@@ -85,7 +85,7 @@ Translated Text: तुम्हारा दिन अच्छा हो!
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 .
@@ -95,7 +95,7 @@ Translated Text: तुम्हारा दिन अच्छा हो!
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Option 1 — Google Colab (Recommended)
 
@@ -122,7 +122,7 @@ jupyter notebook code.ipynb
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 | Package | Purpose |
 |---|---|
@@ -138,7 +138,7 @@ pip install transformers torch sacremoses
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 The notebook is easy to customize:
 
@@ -157,7 +157,7 @@ tokens = tokenizer(["Hello!", "How are you?"], return_tensors="pt", padding=True
 
 ---
 
-## 🔮 Potential Extensions
+## Potential Extensions
 
 - **Batch translation** — pass a list of sentences to translate an entire document at once
 - **Reverse direction** — swap to `Helsinki-NLP/opus-mt-hi-en` for Hindi → English
@@ -169,7 +169,7 @@ tokens = tokenizer(["Hello!", "How are you?"], return_tensors="pt", padding=True
 
 ---
 
-## 📚 References
+## References
 
 - Helsinki-NLP OPUS-MT Models: https://huggingface.co/Helsinki-NLP
 - Hugging Face Model Card: [Helsinki-NLP/opus-mt-en-hi](https://huggingface.co/Helsinki-NLP/opus-mt-en-hi)
@@ -179,7 +179,7 @@ tokens = tokenizer(["Hello!", "How are you?"], return_tensors="pt", padding=True
 
 ---
 
-## 📄 License
+## License
 
 This project is open-source and available under the [MIT License](LICENSE).  
 The MarianMT model weights are subject to the license terms on the [Hugging Face model page](https://huggingface.co/Helsinki-NLP/opus-mt-en-hi).
